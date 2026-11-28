@@ -1,0 +1,19 @@
+# Build outputs
+Debug/
+Release/
+build/
+
+# Compiled files
+*.elf
+*.bin
+*.hex
+*.map
+*.o
+*.d
+*.list
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+*~
